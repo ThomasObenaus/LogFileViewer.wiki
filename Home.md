@@ -8,4 +8,7 @@ On writing plugins for a software that supports logging you are able to provide 
 Currently there are even some general plugins available. The plugins are hosted at [LogFileViewerPlugins](https://github.com/ThomasObenaus/LogFileViewerPlugins/wiki). 
 * The Console-Plugin
 
+## Plugin-API
+For writing your own plugins you have to implement against the [LogFileViewerPluginAPI](https://github.com/ThomasObenaus/LogFileViewerPluginAPI/wiki). On this page there are several tutorials showing how to write a plugin.
+
   
